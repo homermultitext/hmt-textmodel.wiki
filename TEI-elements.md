@@ -25,12 +25,27 @@ Within `TEI/text/body` :
 - `figDesc` Text summary of a (graphic) figure
 - `note` TEI element of last resort to record an editorial note.  Should be avoided if possible.
 
-## Editorial status
+## Status of reading
 
 May not contain any child XML elements.
 
 - `unclear` Reading unclear
 - `gap` Content completely lost
+
+
+## Scribal status
+
+- `add`
+- `del`
+- `sic`
+- `corr`
+- `orig`
+- `reg`
+
+
+## `choice` pairs
+
+- `abbr` / `expan`
 
 
     "foreign",
