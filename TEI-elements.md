@@ -46,15 +46,20 @@ Paired within TEI `choice`:
 - `orig` /  `reg`
 
 
-## Tokenizing
+## 4. Tokenization by content type
 
 
-    "foreign",
-    "num",
+- `foreign` Text not in Greek
+- `num` Number
+- `w` Word (a lexical token; used only if the word is broken up by XML `unclear` or `gap` element
    
 
 
+## 5. Disambiguation
 
+- `persName` Personal name
+- `placeName` Geographic name
+- `rs` Other named entity ("`r`eferring `s`tring")
 
     "cite","q","ref", "title",
     "persName","placeName",
