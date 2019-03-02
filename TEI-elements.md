@@ -12,11 +12,8 @@ Within `TEI/text/body` :
 ## Structure within citable units
 
 
-
-
-- `choice`
-- `list`
-- `item`
+- `choice`  Must contain one of the allowed pairs listed below
+- `list`, containing `item`s.
 - `floatingText`
 
 
