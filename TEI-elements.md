@@ -16,7 +16,7 @@ Within `TEI/text/body` :
 
 - `choice`  Must contain one of the allowed pairs listed below
 - `list`, containing `item`s.
-- `floatingText`
+- `floatingText` Text within or on a graphic element, outside of the linear reading of *Iliad* or *scholia*
 
 ### Metadata ignored in analysis
 
