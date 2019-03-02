@@ -17,8 +17,6 @@ Within `TEI/text/body` :
 - `list`, containing `item`s.
 - `floatingText`
 
-
-
 ### Metadata ignored in analysis
 
 
@@ -64,6 +62,6 @@ Paired within TEI `choice`:
 ## 6. Discourse analysis
 
 
-- `q` text quoted from another source
-- `cite`a cited quotation
-- `ref`
+- `q` Text quoted from another source, when the source is not identified.
+- `cite`  A cited quotation, containing a `q` (the cited content) and a `ref` (the cited source)
+
