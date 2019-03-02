@@ -38,16 +38,23 @@ May not contain any child XML elements.
 - `add` Text added by scribe (with no corresponding deletion)
 - `del`  Text deleted by scribe (with no corresponding addition)
 
-`choice` pairs:
+Paired within TEI `choice`:
 
 - `abbr` / `expan`
 - `sic` /  `corr`
 - `orig` /  `reg`
 
+
+## Tokenizing
+
+
     "foreign",
     "num",
-    "unclear","add","orig","reg","sic","corr","del",
-    "abbr","expan",
+   
+
+
+
+
     "cite","q","ref", "title",
     "persName","placeName",
     "rs"
