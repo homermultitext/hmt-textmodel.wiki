@@ -5,9 +5,9 @@ All TEI elements allowed in HMT, with a short phrase summarizing usage:
 
 Within `TEI/text/body` :
 
-- `div` Books of *Iliad*
+- `div` Books of *Iliad*.  In editions of *scholia*, hierarchically nested `div`s further contain individual *scholia* and their parts.
 - `l`  Lines (within text of *Iliad*)
-- `p`
+- `p` Paragraphs (within text of *scholia*)
 
 ## Structure within citable units
 
