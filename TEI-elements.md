@@ -25,7 +25,7 @@ Within `TEI/text/body` :
 - `figDesc` Text summary of a (graphic) figure
 - `note` TEI element of last resort to record an editorial note.  Should be avoided if possible.
 
-## Status of reading
+## Status of HMT editor's reading
 
 May not contain any child XML elements.
 
@@ -38,9 +38,7 @@ May not contain any child XML elements.
 - `add` Text added by scribe (with no corresponding deletion)
 - `del`  Text deleted by scribe (with no corresponding addition)
 
-
-
-## `choice` pairs
+`choice` pairs:
 
 - `abbr` / `expan`
 - `sic` /  `corr`
