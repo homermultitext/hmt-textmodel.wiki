@@ -1,10 +1,38 @@
 All TEI elements allowed in HMT, with a short phrase summarizing usage:
 
+
+## Citation structure
+
+Within `TEI/text/body` :
+
+- `div` Books of *Iliad*
+- `l`  Lines (within text of *Iliad*)
+- `p`
+
+
+
+
+-  choice
+- list
+- item
+- figDesc
+- floatingText
+
+
+    "foreign",
+    "num",
+    "unclear","add","orig","reg","sic","corr","del",
+    "abbr","expan",
+    "cite","q","ref", "title",
+    "persName","placeName",
+    "rs"
 ## Metadata ignored in analysis
 
 - `note`
 - `ref` Used in scholia editions to identify passage commented on by scholion
 - `figDesc` Text summary of a (graphic) figure
+
+
 [info] - should recognize unclear readings
 [info] - should flag XML elements inside unclear as an error (pending)
 [info] - should recognize TEI num element in tokenization
