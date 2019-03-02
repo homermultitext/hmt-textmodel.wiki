@@ -60,12 +60,12 @@ Paired within TEI `choice`:
 - `persName` Personal name
 - `placeName` Geographic name
 - `rs` Other named entity ("`r`eferring `s`tring")
-
+- `title` Reference to named text
 
 ## 6. Discourse analysis
 
 - `cite`
 - `q`
-- `title`
+
 
 
