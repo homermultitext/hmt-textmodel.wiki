@@ -23,7 +23,14 @@ Within `TEI/text/body` :
 - `figDesc` Text summary of a (graphic) figure
 - `note` TEI element of last resort to record an editorial note.  Should be avoided if possible.
 
-## 2. Status of HMT editor's reading
+
+
+## 2. Content within citable units
+
+
+The following sections are organized hierarchically
+
+## A. Status of HMT editor's reading
 
 May not contain any child XML elements.
 
@@ -31,7 +38,7 @@ May not contain any child XML elements.
 - `gap` Content completely lost
 - `sic` Reading legible but unintelligible (with no corresponding correction)
 
-## 3. Status of scribe's reading
+## B. Status of scribe's reading
 
 - `add` Text added by scribe (with no corresponding deletion)
 - `del`  Text deleted by scribe (with no corresponding addition)
@@ -43,7 +50,7 @@ Paired within TEI `choice`:
 - `orig` /  `reg` Original reading left in text but scribe offers an alternative (`reg`ularized) reading
 
 
-## 4. Tokenization by content type
+## C. Tokenization by content type
 
 
 - `foreign` Text (a lexical token) not in Greek
@@ -52,14 +59,14 @@ Paired within TEI `choice`:
    
 
 
-## 5. Disambiguation
+## D. Disambiguation
 
 - `persName` Personal name
 - `placeName` Geographic name
 - `rs` Other named entity ("`r`eferring `s`tring")
 - `title` Reference to named text
 
-## 6. Discourse analysis
+## E. Discourse analysis
 
 
 - `q` Text quoted from another source, when the source is not identified.
