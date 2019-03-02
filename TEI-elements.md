@@ -49,9 +49,9 @@ Paired within TEI `choice`:
 ## 4. Tokenization by content type
 
 
-- `foreign` Text not in Greek
-- `num` Number
-- `w` Word (a lexical token; used only if the word is broken up by XML `unclear` or `gap` element
+- `foreign` Text (a lexical token) not in Greek
+- `num` Number (a numeric token)
+- `w` Word (a lexical token; used only if the word is broken up by XML `unclear` or `gap` element.  By default, white space separates lexical tokens)
    
 
 
@@ -61,22 +61,11 @@ Paired within TEI `choice`:
 - `placeName` Geographic name
 - `rs` Other named entity ("`r`eferring `s`tring")
 
-    "cite","q","ref", "title",
-    "persName","placeName",
-    "rs"
 
-[info] - should recognize unclear readings
-[info] - should flag XML elements inside unclear as an error (pending)
-[info] - should recognize TEI num element in tokenization
-[info] - should recognize TEI add element in tokenization (pending)
-[info] - should recognize TEI add element within choice in tokenization (pending)
-[info] - should recognize TEI del element in tokenization (pending)
-[info] - should recognize TEI del element within choice in tokenization (pending)
-[info] - should recognize TEI sic element in tokenization (pending)
-[info] - should recognize TEI w element in tokenization (pending)
-[info] - should recognize TEI foreign element in tokenization (pending)
-[info] - should recognize TEI persName element (pending)
-[info] - should recognize TEI placeName element (pending)
-[info] - should recognize TEI rs element (pending)
-[info] - should recognize TEI q element (pending)
-[info] - should recognize TEI title 
+## 6. Discourse analysis
+
+- `cite`
+- `q`
+- `title`
+
+
