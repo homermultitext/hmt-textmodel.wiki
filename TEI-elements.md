@@ -31,22 +31,20 @@ May not contain any child XML elements.
 
 - `unclear` Reading unclear
 - `gap` Content completely lost
+- `sic` Reading legible but unintelligible (with no corresponding correction)
 
+## Scribal and editorial status
 
-## Scribal status
+- `add` Text added by scribe (with no corresponding deletion)
+- `del`  Text deleted by scribe (with no corresponding addition)
 
-- `add`
-- `del`
-- `sic`
-- `corr`
-- `orig`
-- `reg`
 
 
 ## `choice` pairs
 
 - `abbr` / `expan`
-
+- `sic` /  `corr`
+- `orig` /  `reg`
 
     "foreign",
     "num",
