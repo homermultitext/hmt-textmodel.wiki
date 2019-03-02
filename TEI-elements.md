@@ -22,7 +22,6 @@ Within `TEI/text/body` :
 ### Metadata ignored in analysis
 
 
-- `ref` Used in scholia editions to identify passage commented on by scholion
 - `figDesc` Text summary of a (graphic) figure
 - `note` TEI element of last resort to record an editorial note.  Should be avoided if possible.
 
@@ -64,8 +63,7 @@ Paired within TEI `choice`:
 
 ## 6. Discourse analysis
 
-- `cite`
+
 - `q` text quoted from another source
-
-
-
+- `cite`a cited quotation
+- `ref`
