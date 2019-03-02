@@ -1,5 +1,7 @@
 ## 1. Document structure
 
+All attributes identifying parts of the citable structure are *required*.
+
 In *Iliad*:
 
 - `div`: `@n` for book of *Iliad*
