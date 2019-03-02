@@ -65,7 +65,7 @@ Paired within TEI `choice`:
 ## 6. Discourse analysis
 
 - `cite`
-- `q`
+- `q` text quoted from another source
 
 
 
