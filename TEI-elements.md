@@ -1,0 +1,1 @@
+All TEI elements allowed in HMT, with a short phrase summarizing usage:
