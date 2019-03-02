@@ -15,9 +15,9 @@ In *scholia*:
 
 Alphabetically listed by element name:
 
-- `foreign`
-- `persName`
-- `placeName`
-- `num`
+- `foreign`: required `@xml:lang` for name of language
+- `persName`: required `@n` for URN of person
+- `placeName`:  required `@n` for URN of place
+- `num`: required `@value` for numeric value
 - `rs`
 - `title`
