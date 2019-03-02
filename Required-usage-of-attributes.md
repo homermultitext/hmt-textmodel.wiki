@@ -21,5 +21,5 @@ Alphabetically listed by element name:
 - `persName`: required `@n` for URN of person
 - `placeName`:  required `@n` for URN of place
 - `num`: required `@value` for numeric value
-- `rs`
-- `title`
+- `rs`:
+- `title`:  optional `@n` for URN of work if still extant
