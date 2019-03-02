@@ -41,9 +41,9 @@ May not contain any child XML elements.
 
 Paired within TEI `choice`:
 
-- `abbr` / `expan`
-- `sic` /  `corr`
-- `orig` /  `reg`
+- `abbr` / `expan` Abbreviation in text with expansion supplied by HMT editor
+- `sic` /  `corr` Original, erroneous text corrected by scribe
+- `orig` /  `reg` Original reading left in text but scribe offers an alternative (`reg`ularized) reading
 
 
 ## 4. Tokenization by content type
