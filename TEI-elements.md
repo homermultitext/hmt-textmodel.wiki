@@ -11,7 +11,7 @@ Within `TEI/text/body` :
 - `l`  Lines (within text of *Iliad*)
 - `p` Paragraphs (within text of *scholia*)
 
-### Structure within citable units
+### Structure within citable units (rare)
 
 - `list`, containing `item`s.
 - `floatingText` Text within or on a graphic element, outside of the linear reading of *Iliad* or *scholia*
