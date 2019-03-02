@@ -20,10 +20,10 @@ Within `TEI/text/body` :
 
 ## Metadata ignored in analysis
 
-- `note`
+
 - `ref` Used in scholia editions to identify passage commented on by scholion
 - `figDesc` Text summary of a (graphic) figure
-
+- `note` TEI element of last resort to record an editorial note.  Should be avoided if possible.
 
 ## Editorial status
 
