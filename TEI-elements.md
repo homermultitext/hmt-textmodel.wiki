@@ -17,8 +17,23 @@ Within `TEI/text/body` :
 - `choice`
 - `list`
 - `item`
-- `figDesc`
 - `floatingText`
+
+
+
+## Metadata ignored in analysis
+
+- `note`
+- `ref` Used in scholia editions to identify passage commented on by scholion
+- `figDesc` Text summary of a (graphic) figure
+
+
+## Editorial status
+
+May not contain any child XML elements.
+
+- `unclear` Reading unclear
+- `gap` Content completely lost
 
 
     "foreign",
@@ -28,12 +43,6 @@ Within `TEI/text/body` :
     "cite","q","ref", "title",
     "persName","placeName",
     "rs"
-## Metadata ignored in analysis
-
-- `note`
-- `ref` Used in scholia editions to identify passage commented on by scholion
-- `figDesc` Text summary of a (graphic) figure
-
 
 [info] - should recognize unclear readings
 [info] - should flag XML elements inside unclear as an error (pending)
