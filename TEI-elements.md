@@ -9,14 +9,16 @@ Within `TEI/text/body` :
 - `l`  Lines (within text of *Iliad*)
 - `p`
 
+## Structure within citable units
 
 
 
--  choice
-- list
-- item
-- figDesc
-- floatingText
+
+- `choice`
+- `list`
+- `item`
+- `figDesc`
+- `floatingText`
 
 
     "foreign",
