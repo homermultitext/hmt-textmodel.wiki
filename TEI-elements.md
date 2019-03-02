@@ -13,8 +13,6 @@ Within `TEI/text/body` :
 
 ### Structure within citable units
 
-
-- `choice`  Must contain one of the allowed pairs listed below
 - `list`, containing `item`s.
 - `floatingText` Text within or on a graphic element, outside of the linear reading of *Iliad* or *scholia*
 
