@@ -29,7 +29,7 @@ Within `TEI/text/body` :
 ## 2. Content within citable units
 
 
-The following sections are organized hierarchically
+The following elements may appear within citable units of text.  The sections are organized hierarchically:  each section is allowed to contain only elements lower in the hierarchy.  Elements in section **A** may not content any other XML elements;  elements in section **B** may only contain text or elements in **A**;  elements in **C** may contain material from **B** or  **A**;  etc.
 
 ### A. Status of HMT editor's reading
 
