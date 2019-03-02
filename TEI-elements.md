@@ -20,7 +20,7 @@ Within `TEI/text/body` :
 
 
 - `figDesc` Text summary of a (graphic) figure
-- `note` TEI element of last resort to record an editorial note.  Should be avoided if possible.  Usage of TEI `note` is an act of desperation.
+- `note` TEI element of last resort to record an editorial note.  Usage of TEI `note` is an act of desperation and should be avoided if at all possible. 
 
 
 
