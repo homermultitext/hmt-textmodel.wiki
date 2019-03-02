@@ -1,7 +1,8 @@
 All TEI elements allowed in HMT, with a short phrase summarizing usage:
 
 
-## Citation structure
+## 1. Document structure
+### Citation structure
 
 Within `TEI/text/body` :
 
@@ -9,7 +10,7 @@ Within `TEI/text/body` :
 - `l`  Lines (within text of *Iliad*)
 - `p` Paragraphs (within text of *scholia*)
 
-## Structure within citable units
+### Structure within citable units
 
 
 - `choice`  Must contain one of the allowed pairs listed below
@@ -18,7 +19,7 @@ Within `TEI/text/body` :
 
 
 
-## Metadata ignored in analysis
+### Metadata ignored in analysis
 
 
 - `ref` Used in scholia editions to identify passage commented on by scholion
