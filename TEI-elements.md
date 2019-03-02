@@ -2,6 +2,7 @@ All TEI elements allowed in HMT, with a short phrase summarizing usage:
 
 
 ## 1. Document structure
+
 ### Citation structure
 
 Within `TEI/text/body` :
@@ -30,7 +31,7 @@ Within `TEI/text/body` :
 
 The following sections are organized hierarchically
 
-## A. Status of HMT editor's reading
+### A. Status of HMT editor's reading
 
 May not contain any child XML elements.
 
@@ -38,7 +39,7 @@ May not contain any child XML elements.
 - `gap` Content completely lost
 - `sic` Reading legible but unintelligible (with no corresponding correction)
 
-## B. Status of scribe's reading
+### B. Status of scribe's reading
 
 - `add` Text added by scribe (with no corresponding deletion)
 - `del`  Text deleted by scribe (with no corresponding addition)
@@ -50,7 +51,7 @@ Paired within TEI `choice`:
 - `orig` /  `reg` Original reading left in text but scribe offers an alternative (`reg`ularized) reading
 
 
-## C. Tokenization by content type
+### C. Tokenization by content type
 
 
 - `foreign` Text (a lexical token) not in Greek
@@ -59,14 +60,14 @@ Paired within TEI `choice`:
    
 
 
-## D. Disambiguation
+### D. Semantic disambiguation
 
 - `persName` Personal name
 - `placeName` Geographic name
 - `rs` Other named entity ("`r`eferring `s`tring")
 - `title` Reference to named text
 
-## E. Discourse analysis
+### E. Discourse analysis
 
 
 - `q` Text quoted from another source, when the source is not identified.
