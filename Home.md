@@ -8,5 +8,5 @@ All requirements summarized in the links below are accounted for by unit tests i
 
 ## Quick summary of XML usage
 
-- summary of all [TEI elements allowed in HMT editions](https://github.com/homermultitext/hmt-textmodel/wiki/TEI-elements).  (The `hmt-textmodel` library has unit tests on all of these elements.)
-- [required usage of attributes](https://github.com/homermultitext/hmt-textmodel/wiki/Required-usage-of-attributes) (alphabetical by element)
+- summary of all [TEI elements allowed in HMT editions](https://github.com/homermultitext/hmt-textmodel/wiki/TEI-elements).  
+- [required usage of attributes](https://github.com/homermultitext/hmt-textmodel/wiki/Required-usage-of-attributes)
