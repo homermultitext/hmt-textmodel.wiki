@@ -37,7 +37,14 @@ May not contain any child XML elements.
 - `gap` Content completely lost
 - `sic` Reading legible but unintelligible (with no corresponding correction)
 
-### B. Status of scribe's reading
+### B. Tokenization by content type
+
+
+- `foreign` Text (a lexical token) not in Greek
+- `num` Number (a numeric token)
+- `w` Word (a lexical token; used only if the word is broken up by XML `unclear` or `gap` element.  By default, white space separates lexical tokens)
+
+### C. Status of scribe's reading
 
 - `add` Text added by scribe (with no corresponding deletion)
 - `del`  Text deleted by scribe (with no corresponding addition)
@@ -49,12 +56,7 @@ Paired within TEI `choice`:
 - `orig` /  `reg` Original reading left in text but scribe offers an alternative (`reg`ularized) reading
 
 
-### C. Tokenization by content type
 
-
-- `foreign` Text (a lexical token) not in Greek
-- `num` Number (a numeric token)
-- `w` Word (a lexical token; used only if the word is broken up by XML `unclear` or `gap` element.  By default, white space separates lexical tokens)
    
 
 
