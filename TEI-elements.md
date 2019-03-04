@@ -69,5 +69,5 @@ Paired within TEI `choice`:
 
 
 - `q` Text quoted from another source, when the source is not identified.
-- `cite`  A cited quotation, containing a `q` (the cited content) and a `ref` (the cited source)
+- `cit`  A cited quotation, containing a `q` (the cited content) and a `ref` (the cited source)
 
