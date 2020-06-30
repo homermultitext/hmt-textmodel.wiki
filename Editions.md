@@ -9,7 +9,7 @@ The following table summarizes how HMT XML markup could be used to create five d
 5. *multiform normalized*.  The scribal multiform edition with abbreviations expanded by the modern editors.  
 
 
-
+"Decision table" showing what XML content is included in each edition:
 
 | Content | Markup in XML source | Diplomatic edition | Scribally normalized | Scribal multiform | Editorially normalized |  Multiform normalized |
 | --- | --- | --- | --- | --- | --- |
