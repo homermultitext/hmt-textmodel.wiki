@@ -1,3 +1,13 @@
+The `hmt-textmodel` library generates univocal editions from multivalent XML source.
+
+The following table summarizes how HMT XML markup could be used to create five distinct editions:
+
+1. *diplomatic*. A purely diplomatic transcription of what is read on the manuscript page.
+2. *scribally normalized*.  An edition including corrections made by the scribe.
+3. *scribal multiform*.  An edition including corrections made by the scribe together with suggested multiforms offered by the scribe.
+4. *editorially normalized*.  A normalized edition with abbreviations expanded by the modern editors.  
+5. *multiform normalized*.  The scribal multiform edition with abbreviations expanded by the modern editors.  
+
 
 ## Mapping of XML content to editions
 
