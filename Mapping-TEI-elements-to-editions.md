@@ -1,6 +1,6 @@
-| Content | Markup in XML source | Diplomatic edition | Scribally normalized |
-| --- | --- | --- | --- |
-|  Text added by scribe (with no corresponding deletion) | `add` |- | `add` | 
+| Content | Markup in XML source | Diplomatic edition | Scribally normalized | Scribal multiform | Editorially normalized |  Multiform normalized |
+| --- | --- | --- | --- | --- | --- | --- |
+|  Text added by scribe (with no corresponding deletion) | `add` |- | `add` | `add` | `add` | `add` |
 
 
 | Content | Markup in XML source | Diplomatic edition | Scribally normalized | Scribal multiform | Editorially normalized |  Multiform normalized |
