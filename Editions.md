@@ -11,11 +11,9 @@ The following table summarizes how HMT XML markup could be used to create five d
 
 ## Mapping of XML content to editions
 
-
-
 | Content | Markup in XML source | Diplomatic edition | Scribally normalized | Scribal multiform | Editorially normalized |  Multiform normalized |
-| --- | --- | --- | --- | --- | --- |
-|  Text added by scribe (with no corresponding deletion) | `add` |- | `add` | `add` | `add` | `add` |
+| --- | --- | --- | --- | --- | --- | --- |
+|  Text added by scribe (with no corresponding deletion) | **`add`** |- | `add` | `add` | `add` | `add` |
 |  Text deleted by scribe (with no corresponding addition) | `del` |`del` | - |  - | - |  - |
 |  Abbreviation in text with expansion supplied by HMT editor | `abbr / expan` | `abbr` | `abbr`  | `abbr` | `expan` | `expan` |
 | Original, erroneous text corrected by scribe | `sic / corr`  | `sic` | `corr` | `corr` | `corr` | `corr` |
